@@ -1,0 +1,98 @@
+using System;
+using System.Collections;
+using UnityEngine;
+
+public class PairCollector : MonoBehaviour
+{
+    //Ответсвенность только сравнивать объектыы
+    [Header("Match Items")]
+    [SerializeField] private GameObject itemOnTheLeftDoor;
+    [SerializeField] private GameObject itemOnTheRightDoor;
+    private ToyData leftToy;
+    private ToyData rightToy;
+
+    public GameObject ItemOnTheLeftDoor { get { return itemOnTheLeftDoor; } set { itemOnTheLeftDoor = value; } }
+    public GameObject ItemOnTheRightDoor { get { return itemOnTheRightDoor; } private set { } }
+
+    [Header("Force")]
+    [SerializeField] float force;
+    private int multiply;
+
+    private AudioSource audioSource;
+    private PairItemPlacer pairItemPlacer;
+    public event Action FindedMatchItem;
+
+    private void Awake()
+    {
+        audioSource = GetComponent<AudioSource>();
+        pairItemPlacer = GetComponent<PairItemPlacer>();
+    }
+
+    private void Start()
+    {
+        pairItemPlacer.placedItems += IsMatchItems;
+        multiply = 2;
+    }
+
+    public void AddItem(GameObject item)
+    {
+        if (item == itemOnTheLeftDoor || item == itemOnTheRightDoor)
+        {
+            return;
+        }
+
+
+        if (itemOnTheLeftDoor == null)
+        {
+            itemOnTheLeftDoor = item;
+            leftToy = item.GetComponent<PairItem>().TypeData;
+        }
+        else if (itemOnTheRightDoor == null)
+        {
+            itemOnTheRightDoor = item;
+            rightToy = item.GetComponent<PairItem>().TypeData;
+        }
+    }
+
+    private void IsMatchItems()
+    {
+        Debug.Log($"Compare");
+        if (leftToy.Equals(rightToy))
+        {
+            StartCoroutine(DestroyMatchItems());
+        }
+        else
+        {
+            audioSource.Play();
+
+            Rigidbody rgb = itemOnTheLeftDoor.GetComponent<Rigidbody>();
+            Rigidbody rgb2 = itemOnTheRightDoor.GetComponent<Rigidbody>();
+            rgb.isKinematic = false;
+            rgb2.isKinematic = false;
+
+            Vector3 direction = new Vector3(0, 0.1f, 1);
+
+            rgb.AddForce(direction * force * multiply, ForceMode.Impulse);
+            rgb2.AddForce(direction * force * multiply, ForceMode.Impulse);
+            ResetItems();
+        }
+    }
+
+    private IEnumerator DestroyMatchItems()
+    {
+        yield return new WaitForSeconds(0.5f);
+        Destroy(itemOnTheLeftDoor);
+        Destroy(itemOnTheRightDoor);
+        FindedMatchItem?.Invoke();
+        ResetItems();
+    }
+
+    private void ResetItems()
+    {
+        itemOnTheLeftDoor = null;
+        itemOnTheRightDoor = null;
+        leftToy = null;
+        rightToy = null;
+    }
+
+}
