@@ -1826,6 +1826,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8641884748226490905, guid: 1036f8bc55a0bcb4e8491f43b771bd87, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: bfc11b5a0199a6c4287d1b1226c58f81, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3151,6 +3155,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1572703519359770720, guid: 7989e016561f6814da792c2edf3f2ec7, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: bfc11b5a0199a6c4287d1b1226c58f81, type: 2}
     - target: {fileID: 7426580529652602367, guid: 7989e016561f6814da792c2edf3f2ec7, type: 3}
       propertyPath: m_Name
       value: Whistle (1)
@@ -5744,6 +5752,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Whale (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 706883644806631234, guid: 69206bda44580144c9e02d90f0cc9a79, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: bfc11b5a0199a6c4287d1b1226c58f81, type: 2}
     - target: {fileID: 2881140041854450393, guid: 69206bda44580144c9e02d90f0cc9a79, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.25
@@ -7066,7 +7078,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.000030517578, y: -0.000061035156}
+  m_AnchoredPosition: {x: 0, y: -0.000061035156}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2084703849
@@ -7253,6 +7265,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Whale
       objectReference: {fileID: 0}
+    - target: {fileID: 706883644806631234, guid: 69206bda44580144c9e02d90f0cc9a79, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: bfc11b5a0199a6c4287d1b1226c58f81, type: 2}
     - target: {fileID: 2881140041854450393, guid: 69206bda44580144c9e02d90f0cc9a79, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.25
@@ -7351,6 +7367,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1572703519359770720, guid: 7989e016561f6814da792c2edf3f2ec7, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: bfc11b5a0199a6c4287d1b1226c58f81, type: 2}
     - target: {fileID: 7426580529652602367, guid: 7989e016561f6814da792c2edf3f2ec7, type: 3}
       propertyPath: m_Name
       value: Whistle
@@ -7417,6 +7437,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8641884748226490905, guid: 1036f8bc55a0bcb4e8491f43b771bd87, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: bfc11b5a0199a6c4287d1b1226c58f81, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
