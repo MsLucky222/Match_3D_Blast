@@ -21,6 +21,7 @@ public class PairCollector : MonoBehaviour
     private AudioSource audioSource;
     private PairItemPlacer pairItemPlacer;
     public event Action FindedMatchItem;
+    public event Action<ToyData> OnRemoveItem;
 
     private void Awake()
     {
@@ -45,12 +46,12 @@ public class PairCollector : MonoBehaviour
         if (itemOnTheLeftDoor == null)
         {
             itemOnTheLeftDoor = item;
-            leftToy = item.GetComponent<PairItem>().TypeData;
+            leftToy = item.GetComponent<PairItem>().ToyData;
         }
         else if (itemOnTheRightDoor == null)
         {
             itemOnTheRightDoor = item;
-            rightToy = item.GetComponent<PairItem>().TypeData;
+            rightToy = item.GetComponent<PairItem>().ToyData;
         }
     }
 
@@ -80,7 +81,8 @@ public class PairCollector : MonoBehaviour
 
     private IEnumerator DestroyMatchItems()
     {
-        yield return new WaitForSeconds(0.5f);
+        yield return new WaitForSeconds(0.2f);
+        OnRemoveItem?.Invoke(rightToy);
         Destroy(itemOnTheLeftDoor);
         Destroy(itemOnTheRightDoor);
         FindedMatchItem?.Invoke();

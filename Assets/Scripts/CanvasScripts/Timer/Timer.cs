@@ -27,7 +27,7 @@ public class Timer : MonoBehaviour
         else
         {
             text.text = $"00 : 00";
-            Debug.Log("UI You Lose!");
+            GameController.instance.SetState(GameState.Loss);
         }
     }
 }

@@ -3,42 +3,41 @@ using UnityEngine;
 public class GameController : MonoBehaviour
 {
     public static GameController instance;
-    private GameStatus currentState;
+    private GameState currentState;
+    public GameState CurrentState => currentState;
 
     private void Awake()
     {
         instance = this;
     }
 
-    private void Start()
-    {
-        SetState(GameStatus.Play);
-    }
-
     public void PlayGame()
     {
-        SetState(GameStatus.Play);
+        SetState(GameState.Play);
     }
 
     public void PauseGame()
     {
-        SetState(GameStatus.Paused);
+        SetState(GameState.Paused);
     }
 
-    public void SetState(GameStatus newStatus)
+    public void SetState(GameState newState)
     {
-        if(currentState == newStatus) return;
+        if (currentState == newState) return;
 
-        currentState = newStatus;
+        currentState = newState;
 
         switch (currentState)
         {
-            case GameStatus.Play:
-            Time.timeScale = 1f;
-            break;
-            case GameStatus.Paused:
-            Time.timeScale = 0;
-            break;
+            case GameState.Play:
+                Time.timeScale = 1f;
+                break;
+            case GameState.Paused:
+                Time.timeScale = 0;
+                break;
+            default:
+                Time.timeScale = 0;
+                break;
         }
     }
 }

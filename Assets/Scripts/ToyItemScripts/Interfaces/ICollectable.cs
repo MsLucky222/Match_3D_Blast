@@ -1,6 +1,6 @@
 using UnityEngine;
 public interface ICollectable
 {
-    ToyData TypeData { get; }
+    ToyData ToyData { get; }
     Transform Transform { get;}
 }
