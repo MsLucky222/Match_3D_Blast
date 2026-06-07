@@ -10,6 +10,10 @@ public class GameController : MonoBehaviour
     {
         instance = this;
     }
+    private void Start()
+    {
+        SetState(GameState.Play);
+    }
 
     public void PlayGame()
     {

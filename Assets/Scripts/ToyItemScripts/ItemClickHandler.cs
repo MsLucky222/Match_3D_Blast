@@ -13,6 +13,8 @@ public class ItemClickHandler : MonoBehaviour
     }
     private void OnMouseDown()
     {
+        if (GameController.instance.CurrentState != GameState.Play)
+            return;
         pairItemPlacer.RequestPlacer(pairItem, rgb, gameObject);
     }
 }
