@@ -15,7 +15,7 @@ public class SceneController : MonoBehaviour
     private void Start()
     {
         currentScene = SceneManager.GetActiveScene().buildIndex;
-        maxCountScene = SceneManager.sceneCount;
+        maxCountScene = SceneManager.sceneCountInBuildSettings;
     }
 
     public void RestartLevel()

@@ -37,6 +37,11 @@ public class TaskController : MonoBehaviour
         pairCollector.OnRemoveItem += UpdateScore;
     }
 
+    private void OnDisable()
+    {
+        pairCollector.OnRemoveItem -= UpdateScore;
+    }
+
     private void UpdateScore(ToyData toyData)
     {
         if (dictText.ContainsKey(toyData))
@@ -49,7 +54,7 @@ public class TaskController : MonoBehaviour
     {
         string str = dictText[toyData].text;
         int count = int.Parse(str);
-        count--;
+        count -=2;
         dictText[toyData].text = count.ToString();
 
         CheckTasks();
