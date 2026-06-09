@@ -81,7 +81,7 @@ public class PairCollector : MonoBehaviour
 
     private IEnumerator DestroyMatchItems()
     {
-        yield return new WaitForSeconds(0.2f);
+        yield return new WaitForSeconds(0.1f);
         OnRemoveItem?.Invoke(rightToy);
         Destroy(itemOnTheLeftDoor);
         Destroy(itemOnTheRightDoor);

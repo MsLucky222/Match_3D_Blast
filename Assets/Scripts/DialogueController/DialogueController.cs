@@ -29,8 +29,6 @@ public class DialogueController : MonoBehaviour
         {
             sentences.Enqueue(c);
         }
-
-        DisplayNextDialogue();
     }
 
     public void DisplayNextDialogue()

@@ -19,11 +19,11 @@ public class PairItemPlacer : MonoBehaviour
         pairCollector = GetComponent<PairCollector>();
     }
 
-    public void RequestPlacer(ICollectable pairItem, Rigidbody rgbItem, GameObject item)
+    public void RequestPlacer(ICollectable pairItem, GameObject item)
     {
         if (Vector3.Distance(pairItem.Transform.position, leftPoint.position) < 1.5f)
         {
-            StartCoroutine(ReturnItem(pairItem.Transform, rgbItem));
+            StartCoroutine(ReturnItem(pairItem.Transform, pairItem.Rigidbody));
         }
         else
         {
@@ -31,8 +31,8 @@ public class PairItemPlacer : MonoBehaviour
             {
                 return;
             }
-            
-            StartCoroutine(Move(pairItem.Transform, rgbItem, item));
+
+            StartCoroutine(Move(pairItem.Transform, pairItem.Rigidbody, item));
         }
     }
 

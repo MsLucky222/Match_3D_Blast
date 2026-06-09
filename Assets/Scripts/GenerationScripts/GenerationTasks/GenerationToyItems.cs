@@ -4,12 +4,28 @@ using UnityEngine;
 public class GenerationToyItems : MonoBehaviour
 {
     [SerializeField] protected Transform[] points;
-    [SerializeField] private ToySpawnConfig toyItemsSpawn;
+    [SerializeField] private ToySpawnConfig toyItemsSpawnConfig;
+    private List<PairItem> toyPairItems;
+
+    public List<PairItem> ToyPairItems => toyPairItems;
+    public ToySpawnConfig ToyItemsSpawnConfig => toyItemsSpawnConfig;
+    private void Awake()
+    {
+        toyItemsSpawnConfig = GetComponent<ToySpawnConfig>();
+    }
 
     private void Start()
     {
-        ToyItemsSpawn(toyItemsSpawn.TaskToySpawn);
-        ToyItemsSpawn(toyItemsSpawn.RandomToySpawn);
+        toyPairItems = new List<PairItem>();
+        if (toyItemsSpawnConfig.TaskToySpawn.Count != 0)
+        {
+            ToyItemsSpawn(toyItemsSpawnConfig.TaskToySpawn);
+        }
+
+        if (toyItemsSpawnConfig.RandomToySpawn.Count != 0)
+        {
+            ToyItemsSpawn(toyItemsSpawnConfig.RandomToySpawn);
+        }
     }
 
     private void ToyItemsSpawn(List<ToySpawnData> toySpawn)
@@ -28,6 +44,7 @@ public class GenerationToyItems : MonoBehaviour
         int index = Random.Range(0, points.Length);
         Quaternion rotation = Random.rotation;
 
-        Instantiate(prefabToy, points[index].position, rotation);
+        GameObject obj = Instantiate(prefabToy, points[index].position, rotation);
+        toyPairItems.Add(obj.GetComponent<PairItem>());
     }
 }
