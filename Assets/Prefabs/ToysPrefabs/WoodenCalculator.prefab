@@ -10,9 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 5780328182175554379}
   - component: {fileID: 8744021943820481179}
-  - component: {fileID: 8141757791427097650}
   - component: {fileID: 4279196671772448878}
   - component: {fileID: 7687456619850693464}
+  - component: {fileID: 7338375578907695523}
   m_Layer: 0
   m_Name: WoodenCalculator
   m_TagString: Item
@@ -31,7 +31,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 4.0806017, y: 0, z: -2.7508724}
   m_LocalScale: {x: 11, y: 11, z: 11}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 7468385147255523702}
   m_Father: {fileID: 0}
@@ -63,27 +63,6 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!65 &8141757791427097650
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 741827861305572019}
-  m_Material: {fileID: 13400000, guid: 1de20a5279780fc4ba87d1827f524632, type: 2}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 0.64475393, y: 0.6656232, z: 0.34382272}
-  m_Center: {x: -0.00097060204, y: -0.0025385618, z: -0.00037562847}
 --- !u!114 &4279196671772448878
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -110,6 +89,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pairItemPlacer: {fileID: 0}
+--- !u!65 &7338375578907695523
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 741827861305572019}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.08, y: 0.1, z: 0.035}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &6930953813851729565
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -120,15 +120,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 63d21a1ecceaec94f905355e0d594392, type: 3}
       propertyPath: m_LocalScale.x
-      value: 8
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 63d21a1ecceaec94f905355e0d594392, type: 3}
       propertyPath: m_LocalScale.y
-      value: 8
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 63d21a1ecceaec94f905355e0d594392, type: 3}
       propertyPath: m_LocalScale.z
-      value: 8
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 63d21a1ecceaec94f905355e0d594392, type: 3}
       propertyPath: m_LocalPosition.x

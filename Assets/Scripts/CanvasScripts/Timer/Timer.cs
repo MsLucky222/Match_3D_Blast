@@ -27,6 +27,7 @@ public class Timer : MonoBehaviour
         else
         {
             text.text = $"00 : 00";
+            AudioGameController.instance.PlayLossAduio();
             GameController.instance.SetState(GameState.Loss);
         }
     }
