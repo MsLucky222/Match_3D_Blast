@@ -2,8 +2,9 @@ using UnityEngine;
 
 public class AudioGameController : MonoBehaviour
 {
+    [SerializeField] private AduioData audioLoss;
+    [SerializeField] private AduioData audioWin;
     public static AudioGameController instance;
-    [SerializeField] private AudioClip lossAudioClip;
     private AudioSource audioSource;
 
     private void Awake()
@@ -13,7 +14,18 @@ public class AudioGameController : MonoBehaviour
     }
     public void PlayLossAduio()
     {
-        audioSource.clip = lossAudioClip;
+        PlaySound(audioLoss);
+    }
+
+    public void PlayWinAudio()
+    {
+        PlaySound(audioWin);
+    }
+
+    private void PlaySound(AduioData aduioData)
+    {
+        audioSource.volume = aduioData.Value;
+        audioSource.clip = aduioData.AudioClip;
         audioSource.Play();
     }
 }

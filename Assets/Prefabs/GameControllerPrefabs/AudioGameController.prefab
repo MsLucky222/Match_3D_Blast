@@ -141,4 +141,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 49a644cefd1bf31409d7e3be652d687e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  lossAudioClip: {fileID: 8300000, guid: 65a04f9f0731a5646aed2716ff1ad711, type: 3}
+  audioLoss:
+    audioClip: {fileID: 8300000, guid: 65a04f9f0731a5646aed2716ff1ad711, type: 3}
+    value: 0.3
+  audioWin:
+    audioClip: {fileID: 8300000, guid: 015f22eab73e80b418f709917b196a95, type: 3}
+    value: 0.3

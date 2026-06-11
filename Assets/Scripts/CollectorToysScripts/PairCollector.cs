@@ -18,14 +18,14 @@ public class PairCollector : MonoBehaviour
     [SerializeField] float force;
     private int multiply;
 
-    private AudioSource audioSource;
+    private PairCollectorAudio pairCollectorAudio;
     private PairItemPlacer pairItemPlacer;
     public event Action FindedMatchItem;
-    public event Action<ToyData> OnRemoveItem;
+    public event Action<ToyData> RemoveItem;
 
     private void Awake()
     {
-        audioSource = GetComponent<AudioSource>();
+        pairCollectorAudio = GetComponent<PairCollectorAudio>();
         pairItemPlacer = GetComponent<PairItemPlacer>();
     }
 
@@ -64,7 +64,7 @@ public class PairCollector : MonoBehaviour
         }
         else
         {
-            audioSource.Play();
+            pairCollectorAudio.ChoosErrorMergeSound();
 
             Rigidbody rgb = itemOnTheLeftDoor.GetComponent<Rigidbody>();
             Rigidbody rgb2 = itemOnTheRightDoor.GetComponent<Rigidbody>();
@@ -82,7 +82,9 @@ public class PairCollector : MonoBehaviour
     private IEnumerator DestroyMatchItems()
     {
         yield return new WaitForSeconds(0.1f);
-        OnRemoveItem?.Invoke(rightToy);
+        pairCollectorAudio.ChoosMergeSound();
+
+        RemoveItem?.Invoke(rightToy);
         Destroy(itemOnTheLeftDoor);
         Destroy(itemOnTheRightDoor);
         FindedMatchItem?.Invoke();

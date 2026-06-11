@@ -35,20 +35,5 @@ public class GameController : MonoBehaviour
         if (currentState == newState) return;
 
         currentState = newState;
-
-        switch (currentState)
-        {
-            case GameState.Tutorial:
-            case GameState.Loss:
-            case GameState.Play:
-                Time.timeScale = 1f;
-                break;
-            case GameState.Paused:
-                Time.timeScale = 0;
-                break;
-            default:
-                Time.timeScale = 0;
-                break;
-        }
     }
 }

@@ -6,11 +6,17 @@ using UnityEngine.UI;
 
 public class FreezAbility : MonoBehaviour, IAbility
 {
+    [Header("Count Use Ability")]
+    [SerializeField] TextMeshProUGUI textCount;
+    [SerializeField] private int countFreezAbility;
+
+    [Header("Effect  Ability")]
     [SerializeField] TextMeshProUGUI textTime;
     [SerializeField] private float freezCooldown;
     Button button;
 
-    public event Action<float> FreezTimer;
+    public float FreezCooldown => freezCooldown;
+    public event Action FreezTimer;
 
     private void Awake()
     {
@@ -18,11 +24,22 @@ public class FreezAbility : MonoBehaviour, IAbility
         button.onClick.AddListener(OnButtonClick);
     }
 
+    private void Start()
+    {
+        textCount.text = countFreezAbility.ToString();
+    }
+
     private void OnButtonClick()
     {
-        button.interactable = false;
-        StartCoroutine(Cooldown(freezCooldown));
-        FreezTimer?.Invoke(freezCooldown);
+        if (countFreezAbility > 0)
+        {
+            countFreezAbility--;
+            textCount.text = countFreezAbility.ToString();
+            
+            button.interactable = false;
+            StartCoroutine(Cooldown(freezCooldown));
+            FreezTimer?.Invoke();
+        }
     }
 
     public IEnumerator Cooldown(float time)

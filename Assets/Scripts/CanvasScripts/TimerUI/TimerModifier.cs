@@ -6,6 +6,8 @@ public class TimerModifier : MonoBehaviour
     [SerializeField] private FreezAbility freezAbility;
     private Timer timer;
 
+    public FreezAbility FreezAbility => freezAbility;
+
     private void Awake()
     {
         freezAbility = FindFirstObjectByType<FreezAbility>();
@@ -17,10 +19,10 @@ public class TimerModifier : MonoBehaviour
         freezAbility.FreezTimer += TimerFreez;
     }
 
-    private void TimerFreez(float freezCoolDown)
+    private void TimerFreez()
     {
         timer.enabled = false;
-        StartCoroutine(ResetTimerFreez(freezCoolDown));
+        StartCoroutine(ResetTimerFreez(freezAbility.FreezCooldown));
     }
 
     private IEnumerator ResetTimerFreez(float freezCoolDown)
