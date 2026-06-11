@@ -15,7 +15,8 @@ public class FreezAbility : MonoBehaviour, IAbility
     [SerializeField] private float freezCooldown;
     Button button;
 
-    public event Action<float> FreezTimer;
+    public float FreezCooldown => freezCooldown;
+    public event Action FreezTimer;
 
     private void Awake()
     {
@@ -37,7 +38,7 @@ public class FreezAbility : MonoBehaviour, IAbility
             
             button.interactable = false;
             StartCoroutine(Cooldown(freezCooldown));
-            FreezTimer?.Invoke(freezCooldown);
+            FreezTimer?.Invoke();
         }
     }
 

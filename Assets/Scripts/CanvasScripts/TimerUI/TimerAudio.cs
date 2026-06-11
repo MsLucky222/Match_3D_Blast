@@ -5,7 +5,9 @@ public class TimerAudio : MonoBehaviour
     [SerializeField] AudioSource audioSource;
     [SerializeField] private AduioData audioTick;
     [SerializeField] private AduioData audioTickEnd;
+    [SerializeField] private AduioData audioFreezTimer;
     private Timer timer;
+    private TimerModifier timerModifier;
 
     private bool isPlayTick;
     private bool isPlayTickEnd;
@@ -14,7 +16,13 @@ public class TimerAudio : MonoBehaviour
     private void Awake()
     {
         timer = GetComponent<Timer>();
+        timerModifier = GetComponent<TimerModifier>();
         audioSource = GetComponent<AudioSource>();
+    }
+
+    private void Start()
+    {
+        timerModifier.FreezAbility.FreezTimer += PlayFreezTimerSound;
     }
 
     private void Update()
@@ -45,6 +53,11 @@ public class TimerAudio : MonoBehaviour
             isLoss = true;
             AudioGameController.instance.PlayLossAduio();
         }
+    }
+
+    private void PlayFreezTimerSound()
+    {
+        PlaySound(audioFreezTimer);
     }
 
     private void PlaySound(AduioData aduioData)
