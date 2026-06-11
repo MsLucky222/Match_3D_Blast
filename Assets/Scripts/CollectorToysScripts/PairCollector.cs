@@ -57,7 +57,6 @@ public class PairCollector : MonoBehaviour
 
     private void IsMatchItems()
     {
-        Debug.Log($"Compare");
         if (leftToy.Equals(rightToy))
         {
             StartCoroutine(DestroyMatchItems());

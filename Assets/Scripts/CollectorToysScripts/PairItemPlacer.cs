@@ -41,7 +41,7 @@ public class PairItemPlacer : MonoBehaviour
         pairCollector.AddItem(item);
         Quaternion targetRotation = Quaternion.Euler(-90, 0, -180);
 
-        while (Vector3.Distance(targetItem.position, targetPoint) >= 0.5f)
+        while (targetItem != null && Vector3.Distance(targetItem.position, targetPoint) >= 0.5f)
         {
             targetItem.position = Vector3.MoveTowards(targetItem.position, targetPoint, Time.deltaTime * speed * multiply);
             targetItem.rotation = Quaternion.RotateTowards(targetItem.rotation, targetRotation, Time.deltaTime * speed * multiply);
