@@ -7,6 +7,7 @@ public class SceneController : MonoBehaviour
     public static SceneController instance;
     private int maxCountScene;
     private int currentScene;
+
     private void Awake()
     {
         instance = this;

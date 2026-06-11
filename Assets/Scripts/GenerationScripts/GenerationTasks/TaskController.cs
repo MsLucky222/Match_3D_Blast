@@ -12,6 +12,7 @@ public class TaskController : MonoBehaviour
 
     private void Awake()
     {
+        pairCollector = FindFirstObjectByType<PairCollector>();
         dictText = new Dictionary<ToyData, TextMeshProUGUI>();
 
         for (int i = 0; i < toySpawnTasks.TaskToySpawn.Count; i++)
@@ -34,12 +35,12 @@ public class TaskController : MonoBehaviour
 
     private void OnEnable()
     {
-        pairCollector.OnRemoveItem += UpdateScore;
+        pairCollector.RemoveItem += UpdateScore;
     }
 
     private void OnDisable()
     {
-        pairCollector.OnRemoveItem -= UpdateScore;
+        pairCollector.RemoveItem -= UpdateScore;
     }
 
     private void UpdateScore(ToyData toyData)
@@ -54,7 +55,7 @@ public class TaskController : MonoBehaviour
     {
         string str = dictText[toyData].text;
         int count = int.Parse(str);
-        count -=2;
+        count -= 2;
         dictText[toyData].text = count.ToString();
 
         CheckTasks();
@@ -71,6 +72,7 @@ public class TaskController : MonoBehaviour
 
         if (sum == 0)
         {
+            AudioGameController.instance.PlayWinAudio();
             GameController.instance.SetState(GameState.Win);
         }
     }

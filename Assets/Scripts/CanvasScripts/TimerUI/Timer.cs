@@ -4,9 +4,11 @@ using UnityEngine;
 public class Timer : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI text;
-    [SerializeField] private float time;
+    [SerializeField] private float timer;
     private int minute;
     private int second;
+
+    public float TimerUI => timer;
 
     private void Update()
     {
@@ -15,19 +17,18 @@ public class Timer : MonoBehaviour
 
     private void TimeOut()
     {
-        if (time > 0)
+        if (timer > 0)
         {
-            time -= Time.deltaTime;
+            timer -= Time.deltaTime;
 
-            minute = Mathf.FloorToInt(time / 60);
-            second = Mathf.FloorToInt(time % 60);
+            minute = Mathf.FloorToInt(timer / 60);
+            second = Mathf.FloorToInt(timer % 60);
 
             text.text = $"{minute:00} : {second:00}";
         }
         else
         {
             text.text = $"00 : 00";
-            AudioGameController.instance.PlayLossAduio();
             GameController.instance.SetState(GameState.Loss);
         }
     }

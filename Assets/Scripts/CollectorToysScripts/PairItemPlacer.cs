@@ -1,6 +1,5 @@
 using System;
 using System.Collections;
-using Unity.VisualScripting;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
@@ -21,7 +20,7 @@ public class PairItemPlacer : MonoBehaviour
 
     public void RequestPlacer(ICollectable pairItem, GameObject item)
     {
-        if (Vector3.Distance(pairItem.Transform.position, leftPoint.position) < 1.5f)
+        if (item == pairCollector.ItemOnTheLeftDoor)
         {
             StartCoroutine(ReturnItem(pairItem.Transform, pairItem.Rigidbody));
         }
@@ -40,14 +39,15 @@ public class PairItemPlacer : MonoBehaviour
     {
         Vector3 targetPoint = pairCollector.ItemOnTheLeftDoor == null ? leftPoint.position : pairCollector.ItemOnTheRightDoor == null ? rightPoint.position : targetItem.position;
         pairCollector.AddItem(item);
+        Quaternion targetRotation = Quaternion.Euler(-90, 0, -180);
 
-        while (Vector3.Distance(targetItem.position, targetPoint) > 0.5f)
+        while (Vector3.Distance(targetItem.position, targetPoint) >= 0.5f)
         {
             targetItem.position = Vector3.MoveTowards(targetItem.position, targetPoint, Time.deltaTime * speed * multiply);
-            targetItem.rotation = Quaternion.RotateTowards(targetItem.rotation, Quaternion.identity, Time.deltaTime * speed * multiply);
+            targetItem.rotation = Quaternion.RotateTowards(targetItem.rotation, targetRotation, Time.deltaTime * speed * multiply);
             yield return null;
         }
-        targetItem.rotation = Quaternion.identity;
+        targetItem.rotation = targetRotation;
         targetItem.position = targetPoint;
         rgb.isKinematic = true;
 
