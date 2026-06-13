@@ -1,9 +1,11 @@
 using System.Collections;
+using Microsoft.Unity.VisualStudio.Editor;
 using UnityEngine;
 
 public class TimerModifier : MonoBehaviour
 {
-    [SerializeField] private FreezAbility freezAbility;
+    [SerializeField] private GameObject imageFreez;
+    private FreezAbility freezAbility;
     private Timer timer;
 
     public FreezAbility FreezAbility => freezAbility;
@@ -22,6 +24,7 @@ public class TimerModifier : MonoBehaviour
     private void TimerFreez()
     {
         timer.enabled = false;
+        imageFreez.SetActive(true);
         StartCoroutine(ResetTimerFreez(freezAbility.FreezCooldown));
     }
 
@@ -33,6 +36,7 @@ public class TimerModifier : MonoBehaviour
             yield return null;
         }
 
+        imageFreez.SetActive(false);
         timer.enabled = true;
     }
 }

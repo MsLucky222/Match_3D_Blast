@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 5049195235161486862}
   - component: {fileID: 889550882626640445}
   m_Layer: 0
-  m_Name: AudioGameController
+  m_Name: AudioResultLevel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -42,7 +42,7 @@ AudioSource:
   m_GameObject: {fileID: 2239323726544555586}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -8723278347625565022, guid: d79ccd0b693a54c4db9432d5372e4e28, type: 2}
   m_audioClip: {fileID: 0}
   m_PlayOnAwake: 0
   m_Volume: 1

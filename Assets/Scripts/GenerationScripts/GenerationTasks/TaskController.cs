@@ -72,8 +72,15 @@ public class TaskController : MonoBehaviour
 
         if (sum == 0)
         {
-            AudioGameController.instance.PlayWinAudio();
-            GameController.instance.SetState(GameState.Win);
+            ResultSoundLevel.instance.PlayWinAudio();
+            if (SceneController.instance.CurrentScene == SceneController.instance.MaxCountScene - 1)
+            {
+                GameController.instance.SetState(GameState.WinGame);
+            }
+            else
+            {
+                GameController.instance.SetState(GameState.Win);
+            }
         }
     }
 

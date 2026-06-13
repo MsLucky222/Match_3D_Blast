@@ -8,6 +8,9 @@ public class SceneController : MonoBehaviour
     private int maxCountScene;
     private int currentScene;
 
+    public int CurrentScene => currentScene;
+    public int MaxCountScene => maxCountScene;
+
     private void Awake()
     {
         instance = this;
@@ -28,7 +31,7 @@ public class SceneController : MonoBehaviour
     public void NextScene()
     {
         Time.timeScale = 1f;
-        int nextScene = currentScene > maxCountScene ? 0 : currentScene + 1;
+        int nextScene = currentScene + 1;
         SceneManager.LoadScene(nextScene);
     }
 

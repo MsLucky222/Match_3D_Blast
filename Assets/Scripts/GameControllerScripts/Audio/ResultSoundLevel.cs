@@ -1,10 +1,10 @@
 using UnityEngine;
 
-public class AudioGameController : MonoBehaviour
+public class ResultSoundLevel : MonoBehaviour
 {
     [SerializeField] private AduioData audioLoss;
     [SerializeField] private AduioData audioWin;
-    public static AudioGameController instance;
+    public static ResultSoundLevel instance;
     private AudioSource audioSource;
 
     private void Awake()

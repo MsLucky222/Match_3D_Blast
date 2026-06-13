@@ -4,6 +4,7 @@ public class LevelController : MonoBehaviour
 {
     [SerializeField] private GameObject menuWin;
     [SerializeField] private GameObject menuLoss;
+    [SerializeField] private GameObject menuWinGame;
     private GameState state;
     private GameState currentState;
 
@@ -26,6 +27,9 @@ public class LevelController : MonoBehaviour
                 break;
             case GameState.Loss:
                 menuLoss.SetActive(true);
+                break;
+            case GameState.WinGame:
+                menuWinGame.SetActive(true);
                 break;
             default:
                 break;

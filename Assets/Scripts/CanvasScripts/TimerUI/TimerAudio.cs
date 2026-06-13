@@ -51,7 +51,7 @@ public class TimerAudio : MonoBehaviour
         else if (timer.TimerUI <= 1 && !isLoss)
         {
             isLoss = true;
-            AudioGameController.instance.PlayLossAduio();
+            ResultSoundLevel.instance.PlayLossAduio();
         }
     }
 
