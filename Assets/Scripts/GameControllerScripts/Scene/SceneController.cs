@@ -37,6 +37,6 @@ public class SceneController : MonoBehaviour
 
     public void Quit()
     {
-        EditorApplication.isPlaying = false;
+        Application.Quit();
     }
 }
