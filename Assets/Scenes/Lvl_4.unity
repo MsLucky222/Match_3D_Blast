@@ -684,6 +684,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TimerUI
       objectReference: {fileID: 0}
+    - target: {fileID: 4074869748965076497, guid: ace129eb277b3e4409539219f484b719, type: 3}
+      propertyPath: timer
+      value: 180
+      objectReference: {fileID: 0}
     - target: {fileID: 4878047309809369473, guid: ace129eb277b3e4409539219f484b719, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1134,7 +1138,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: d5611690969d57c4c8c087c48bffe986, type: 3}
+  m_Sprite: {fileID: 21300000, guid: f78d50908fdcf8041bc1b3c13014dc1a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1262,7 +1266,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 9f9487482bca763488f1e4586194a4a6, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 6a329b773c2cb254da3d6ca1ac835eee, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1617,7 +1621,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 0821a2632f53d58418541cd530087f6e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 63ac0a3eda1a95e4080105a4a8e75ed5, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2120,7 +2124,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 86ff70b179217614685732dd7612545e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 005b72f27d5b175469eba5ebfe98f0a9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2761,7 +2765,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 8c3b4951f5f450542aee5bec218736dd, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 399c12d9ed04c4f4da14a9c3c370e17a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2907,30 +2911,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   taskToySpawn:
-  - toy: {fileID: 9059127179922301344, guid: fdf88a3da70fd1149996398e5e8f0680, type: 3}
+  - toy: {fileID: 8579667233362299107, guid: 8f2837499c579484a88ccf8e5f06f6f6, type: 3}
     countToy: 4
-  - toy: {fileID: 1568396707451854507, guid: 48be0027ddc76f048bff9d28b60828ba, type: 3}
+  - toy: {fileID: 8512456635982614719, guid: 1237636f22d012e479db07f1366665f8, type: 3}
     countToy: 4
-  - toy: {fileID: 2961999598731586750, guid: f5d5c01937070e041b4a4a8a95bc746f, type: 3}
+  - toy: {fileID: 4666873419509826601, guid: a92a58a6b8e1dc64fb433b55689809d7, type: 3}
     countToy: 4
-  - toy: {fileID: 195891172176053942, guid: 69206bda44580144c9e02d90f0cc9a79, type: 3}
+  - toy: {fileID: 964500609015576948, guid: 2e90945265070f34097e5ef027e002f5, type: 3}
     countToy: 4
-  - toy: {fileID: 8525763554998814341, guid: ffe0b87f4c8fd6e4db8a86a424818582, type: 3}
+  - toy: {fileID: 4999558315102478131, guid: 6f09c56cd63eea34b80a4f4bf0b87fd3, type: 3}
     countToy: 4
-  - toy: {fileID: 3155573634192119045, guid: 7a7e69b9e54a58e4fb67ab2206835600, type: 3}
+  - toy: {fileID: 6616560686198281468, guid: 3d446aff5a31a254284203c8919ac9df, type: 3}
     countToy: 4
   randomToySpawn:
-  - toy: {fileID: 2214245848143352244, guid: 81f4eab0cefa88449a5645d212acec7e, type: 3}
-    countToy: 2
-  - toy: {fileID: 5582183928517087252, guid: 09ffed7896230b444927477b356ce649, type: 3}
-    countToy: 2
-  - toy: {fileID: 3967542516271669616, guid: aad361bd40cefb5418e5a6eef8c7edaa, type: 3}
-    countToy: 2
-  - toy: {fileID: 4954775844440768148, guid: 8279c142dabd15645a3afda956e47077, type: 3}
-    countToy: 2
-  - toy: {fileID: 5251941166498462630, guid: ce940431f0625374e95c2f393028453f, type: 3}
-    countToy: 2
-  - toy: {fileID: 8659310922690009244, guid: 6fb0f8d0321370a4395d7baa2598d433, type: 3}
+  - toy: {fileID: 4154848753529928213, guid: 88f68fc6161bebc49902f7e9b95508ca, type: 3}
+    countToy: 200
+  - toy: {fileID: 2276919333296575214, guid: 74773cb3bbb3669459d042dcf355c8c0, type: 3}
     countToy: 2
 --- !u!114 &1679238230
 MonoBehaviour:
@@ -3199,7 +3195,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: bc1a2f46ec007dd469276c497ce2c65d, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5b54bea966c962147a55dd4d569c2efe, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

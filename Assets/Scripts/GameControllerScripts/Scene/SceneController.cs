@@ -14,6 +14,7 @@ public class SceneController : MonoBehaviour
     private void Awake()
     {
         instance = this;
+        Application.targetFrameRate = 144;
     }
 
     private void Start()
