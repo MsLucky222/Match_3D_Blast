@@ -8,7 +8,7 @@ ModelImporter:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
       name: Color_Grid
-    second: {fileID: 7785326455242585146, guid: a849418776135424f959f1830cd82fdc, type: 3}
+    second: {fileID: 2100000, guid: 928df2d1e87ea804790c3a73f73f0748, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
