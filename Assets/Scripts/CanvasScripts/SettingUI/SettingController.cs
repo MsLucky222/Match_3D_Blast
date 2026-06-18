@@ -8,32 +8,39 @@ public class SettingController : MonoBehaviour
     [SerializeField] private Slider allAudioSlider;
     [SerializeField] private Slider musicSlider;
     [SerializeField] private Slider SFXSlider;
+    private float multiply;
 
     private void Start()
     {
-        allAudioSlider.value = PlayerPrefs.GetFloat("allAudioVolume", 1f);
-        musicSlider.value = PlayerPrefs.GetFloat("musicVolume", 1f);
-        SFXSlider.value = PlayerPrefs.GetFloat("SFXVolume", 1f);
+        multiply = 25f;
+        SetBaseVolumeAudio();
+    }
+
+    private void SetBaseVolumeAudio()
+    {
+        allAudioSlider.value = PlayerPrefs.GetFloat("allAudioVolume");
+        musicSlider.value = PlayerPrefs.GetFloat("musicVolume");
+        SFXSlider.value = PlayerPrefs.GetFloat("SFXVolume");
     }
 
     public void SetAllAudioVolume()
     {
         float volume = allAudioSlider.value;
-        myMixer.SetFloat("allAudio", Mathf.Log10(volume) * 20);
+        myMixer.SetFloat("allAudio", Mathf.Log10(volume) * multiply);
         PlayerPrefs.SetFloat("allAudioVolume", volume);
     }
 
     public void SetMusicVolume()
     {
         float volume = musicSlider.value;
-        myMixer.SetFloat("music", Mathf.Log10(volume) * 20);
+        myMixer.SetFloat("music", Mathf.Log10(volume) * multiply);
         PlayerPrefs.SetFloat("musicVolume", volume);
     }
 
     public void SetSFXVolume()
     {
         float volume = SFXSlider.value;
-        myMixer.SetFloat("SFX", Mathf.Log10(volume) * 20);
+        myMixer.SetFloat("SFX", Mathf.Log10(volume) * multiply);
         PlayerPrefs.SetFloat("SFXVolume", volume);
     }
 }

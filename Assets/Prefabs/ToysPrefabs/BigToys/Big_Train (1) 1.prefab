@@ -14,7 +14,6 @@ GameObject:
   - component: {fileID: 1415189505145730688}
   - component: {fileID: 5786710430944459772}
   - component: {fileID: 5460985580623792380}
-  - component: {fileID: 3745957303283128584}
   m_Layer: 0
   m_Name: Big_Train (1) 1
   m_TagString: Item
@@ -210,22 +209,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pairItemPlacer: {fileID: 0}
---- !u!114 &3745957303283128584
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1295123833376680658}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e6705f53b25dfc242bd1dd4cade43f2b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  audioSource: {fileID: 0}
-  clickAudio:
-    audioClip: {fileID: 8300000, guid: c3801b3442710fe4caaa2610cd035516, type: 3}
-    value: 0.8
 --- !u!1001 &7135995465347505039
 PrefabInstance:
   m_ObjectHideFlags: 0

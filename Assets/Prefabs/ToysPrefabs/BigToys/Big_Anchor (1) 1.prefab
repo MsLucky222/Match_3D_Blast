@@ -14,7 +14,6 @@ GameObject:
   - component: {fileID: 6720480629234647126}
   - component: {fileID: 6664568297563198126}
   - component: {fileID: 2853189085797915278}
-  - component: {fileID: 2925977636366190218}
   m_Layer: 0
   m_Name: Big_Anchor (1) 1
   m_TagString: Item
@@ -210,22 +209,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pairItemPlacer: {fileID: 0}
---- !u!114 &2925977636366190218
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4963954187553663694}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e6705f53b25dfc242bd1dd4cade43f2b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  audioSource: {fileID: 0}
-  clickAudio:
-    audioClip: {fileID: 8300000, guid: c3801b3442710fe4caaa2610cd035516, type: 3}
-    value: 0.8
 --- !u!1001 &1803861721505864855
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -14,7 +14,6 @@ GameObject:
   - component: {fileID: 2907307789886439835}
   - component: {fileID: 8444087327551669453}
   - component: {fileID: 7279558843890418065}
-  - component: {fileID: 9134521828282469358}
   m_Layer: 0
   m_Name: Submarine (1)
   m_TagString: Item
@@ -210,22 +209,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pairItemPlacer: {fileID: 0}
---- !u!114 &9134521828282469358
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8041719010119184559}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e6705f53b25dfc242bd1dd4cade43f2b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  audioSource: {fileID: 0}
-  clickAudio:
-    audioClip: {fileID: 8300000, guid: c3801b3442710fe4caaa2610cd035516, type: 3}
-    value: 0.8
 --- !u!1001 &4810991553598496761
 PrefabInstance:
   m_ObjectHideFlags: 0

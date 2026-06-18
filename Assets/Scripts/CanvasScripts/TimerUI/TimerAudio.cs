@@ -6,56 +6,55 @@ public class TimerAudio : MonoBehaviour
     [SerializeField] private AduioData audioTick;
     [SerializeField] private AduioData audioTickEnd;
     [SerializeField] private AduioData audioFreezTimer;
-    private Timer timer;
-    private TimerModifier timerModifier;
-
-    private bool isPlayTick;
-    private bool isPlayTickEnd;
-    private bool isLoss;
+    private int currentSound;
 
     private void Awake()
     {
-        timer = GetComponent<Timer>();
-        timerModifier = GetComponent<TimerModifier>();
         audioSource = GetComponent<AudioSource>();
     }
 
     private void Start()
     {
-        timerModifier.FreezAbility.FreezTimer += PlayFreezTimerSound;
+        GameController.instance.ChangeGameState += IsPausedAudio;
     }
 
-    private void Update()
+    private void IsPausedAudio(GameState currentState)
     {
-        if (GameController.instance.CurrentState == GameState.Play)
+        if (currentState != GameState.Play)
         {
-            ChooseSound();
+            audioSource.Pause();
         }
         else
         {
-            audioSource.Stop();
+            audioSource.UnPause();
         }
     }
-    private void ChooseSound()
+    public void ChooseSound(int sound)
     {
-        if (timer.TimerUI <= 6 && !isPlayTick)
+        if(currentSound == sound) return;
+
+
+        switch (sound)
         {
-            isPlayTick = true;
-            PlaySound(audioTick);
+            case 1:
+                PlaySound(audioTick);
+                break;
+            case 2:
+                PlaySound(audioTickEnd);
+                break;
+            case 3:
+                audioSource.loop = false;
+                ResultSoundLevel.instance.PlayLossAduio();
+                break;
+            default:
+                Debug.Log("not exist this audio");
+                break;
         }
-        else if (timer.TimerUI <= 2 && !isPlayTickEnd)
-        {
-            isPlayTickEnd = true;
-            PlaySound(audioTickEnd);
-        }
-        else if (timer.TimerUI <= 1 && !isLoss)
-        {
-            isLoss = true;
-            ResultSoundLevel.instance.PlayLossAduio();
-        }
+
+        currentSound = sound;
     }
 
-    private void PlayFreezTimerSound()
+    public void PlayFreezTimerSound()
     {
         PlaySound(audioFreezTimer);
     }

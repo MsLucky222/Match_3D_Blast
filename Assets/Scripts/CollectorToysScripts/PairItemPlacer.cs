@@ -5,24 +5,37 @@ using Random = UnityEngine.Random;
 
 public class PairItemPlacer : MonoBehaviour
 {
+    [Header("Base Position")]
     [SerializeField] private Transform[] basePoint;
+    [Header("Target Place Position")]
     [SerializeField] private Transform leftPoint;
     [SerializeField] private Transform rightPoint;
+
+    [Header("Parameters for the Move Items")]
     [SerializeField] private float speed = 5f;
-    [SerializeField] private float multiply = 3f;
+    [SerializeField] private float riseSpeed = 2f;
+    private float multiply = 3f;
+
+    [Header("Particle")]
+    [SerializeField] private GameObject particlePrefabClick;
+
     public event Action placedItems;
     private PairCollector pairCollector;
+    private PairCollectorAudio pairCollectorAudio;
 
     private void Awake()
     {
+        pairCollectorAudio = GetComponent<PairCollectorAudio>();
         pairCollector = GetComponent<PairCollector>();
     }
 
     public void RequestPlacer(ICollectable pairItem, GameObject item)
     {
+        Instantiate(particlePrefabClick, item.transform.position, particlePrefabClick.transform.rotation);
+        pairCollectorAudio.ChooseClikSound();
         if (item == pairCollector.ItemOnTheLeftDoor)
         {
-            StartCoroutine(ReturnItem(pairItem.Transform, pairItem.Rigidbody));
+            StartCoroutine(ReturnItem(pairItem.Transform, pairItem.Rigidbody, item));
         }
         else
         {
@@ -38,12 +51,21 @@ public class PairItemPlacer : MonoBehaviour
     private IEnumerator Move(Transform targetItem, Rigidbody rgb, GameObject item)
     {
         Vector3 targetPoint = pairCollector.ItemOnTheLeftDoor == null ? leftPoint.position : pairCollector.ItemOnTheRightDoor == null ? rightPoint.position : targetItem.position;
+        item.layer = 6;
         pairCollector.AddItem(item);
         Quaternion targetRotation = Quaternion.Euler(-90, 0, -180);
+        Vector3 pos;
 
         while (targetItem != null && Vector3.Distance(targetItem.position, targetPoint) >= 0.5f)
         {
-            targetItem.position = Vector3.MoveTowards(targetItem.position, targetPoint, Time.deltaTime * speed * multiply);
+            pos = Vector3.MoveTowards(targetItem.position, targetPoint, Time.deltaTime * speed * multiply);
+
+            if (targetItem.position.y < targetPoint.y)
+            {
+                pos += Vector3.up * riseSpeed * Time.deltaTime;
+            }
+
+            targetItem.position = pos;
             targetItem.rotation = Quaternion.RotateTowards(targetItem.rotation, targetRotation, Time.deltaTime * speed * multiply);
             yield return null;
         }
@@ -57,7 +79,7 @@ public class PairItemPlacer : MonoBehaviour
         }
     }
 
-    private IEnumerator ReturnItem(Transform targetItem, Rigidbody rgb)
+    private IEnumerator ReturnItem(Transform targetItem, Rigidbody rgb, GameObject item)
     {
         rgb.isKinematic = false;
         pairCollector.ItemOnTheLeftDoor = null;
@@ -71,5 +93,6 @@ public class PairItemPlacer : MonoBehaviour
             targetItem.rotation = Quaternion.RotateTowards(targetItem.rotation, Quaternion.identity, Time.deltaTime * speed * multiply);
             yield return null;
         }
+        item.layer = 0;
     }
 }

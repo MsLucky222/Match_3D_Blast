@@ -5,6 +5,7 @@ public class PairCollectorAudio : MonoBehaviour
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private AduioData aduioMerge;
     [SerializeField] private AduioData aduioErrorMerge;
+    [SerializeField] private AduioData audioClick;
 
     private void Awake()
     {
@@ -15,6 +16,11 @@ public class PairCollectorAudio : MonoBehaviour
     {
         audioSource.volume = aduioMerge.Value;
         audioSource.clip = aduioMerge.AudioClip;
+    }
+
+    public void ChooseClikSound()
+    {
+        PlaySound(audioClick);
     }
 
     public void ChoosErrorMergeSound()

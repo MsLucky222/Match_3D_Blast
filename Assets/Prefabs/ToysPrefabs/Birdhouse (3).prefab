@@ -14,7 +14,6 @@ GameObject:
   - component: {fileID: 1195274265116671726}
   - component: {fileID: 583331510984810891}
   - component: {fileID: 685419957956579457}
-  - component: {fileID: -3142577641132824964}
   m_Layer: 0
   m_Name: Birdhouse (3)
   m_TagString: Item
@@ -210,22 +209,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pairItemPlacer: {fileID: 0}
---- !u!114 &-3142577641132824964
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2067288551921983061}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e6705f53b25dfc242bd1dd4cade43f2b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  audioSource: {fileID: 0}
-  clickAudio:
-    audioClip: {fileID: 8300000, guid: c3801b3442710fe4caaa2610cd035516, type: 3}
-    value: 0.8
 --- !u!1001 &2566068109267228350
 PrefabInstance:
   m_ObjectHideFlags: 0

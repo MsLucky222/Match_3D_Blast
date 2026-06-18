@@ -1,3 +1,4 @@
+using System;
 using TMPro;
 using UnityEngine;
 
@@ -8,14 +9,25 @@ public class Timer : MonoBehaviour
     private int minute;
     private int second;
 
-    public float TimerUI => timer;
+    private TimerAudio timerAudio;
+    private bool playedFirstSound;
+    private bool playedSecondSound;
+    private bool playedLastSound;
+
+    public event Action TimeOut;
+
+    private void Awake()
+    {
+        timerAudio = GetComponent<TimerAudio>();
+    }
 
     private void Update()
     {
-        TimeOut();
+        TimerCount();
+        PlaySound();
     }
 
-    private void TimeOut()
+    private void TimerCount()
     {
         if (timer > 0)
         {
@@ -30,6 +42,28 @@ public class Timer : MonoBehaviour
         {
             text.text = $"00 : 00";
             GameController.instance.SetState(GameState.Loss);
+        }
+    }
+
+    private void PlaySound()
+    {
+        if(timer <= 10 && !playedFirstSound)
+        {
+            TimeOut?.Invoke();
+            playedFirstSound = true;
+            timerAudio.ChooseSound(1);
+        }
+
+        if(timer <= 2 && !playedSecondSound)
+        {
+            playedSecondSound = true;
+            timerAudio.ChooseSound(2);
+        }
+
+        if(timer <= 0 && !playedLastSound)
+        {
+            playedLastSound = true;
+            timerAudio.ChooseSound(3);
         }
     }
 }

@@ -5,22 +5,14 @@ public class LevelController : MonoBehaviour
     [SerializeField] private GameObject menuWin;
     [SerializeField] private GameObject menuLoss;
     [SerializeField] private GameObject menuWinGame;
-    private GameState state;
-    private GameState currentState;
 
-    private void Update()
+    private void Start()
     {
-        state = GameController.instance.CurrentState;
-        CheckStatus(state);
+        GameController.instance.ChangeGameState += CheckStatus;
     }
-
-    private void CheckStatus(GameState gameState)
+    private void CheckStatus(GameState currentState)
     {
-        if (gameState == currentState) return;
-
-        currentState = gameState;
-
-        switch (gameState)
+        switch (currentState)
         {
             case GameState.Win:
                 menuWin.SetActive(true);

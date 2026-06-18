@@ -6,7 +6,6 @@ public class GameMusic : MonoBehaviour
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private AduioData[] aduioData;
     private int currentScene;
-    private bool isStoped;
 
     private void Awake()
     {
@@ -16,23 +15,21 @@ public class GameMusic : MonoBehaviour
     private void Start()
     {
         currentScene = SceneManager.GetActiveScene().buildIndex;
+        GameController.instance.ChangeGameState += StateMusic;
         ChooseMusic();
     }
 
-    private void Update()
+    private void StateMusic(GameState currentState)
     {
-        if (GameController.instance.CurrentState != GameState.Play)
+        if (currentState == GameState.Play || currentState == GameState.Tutorial)
         {
-            isStoped = true;
-            audioSource.Pause();
-        }
-        else if (GameController.instance.CurrentState == GameState.Play && isStoped)
-        {
-            isStoped = false;
             audioSource.UnPause();
         }
+        else
+        {
+            audioSource.Pause();
+        }
     }
-
     private void ChooseMusic()
     {
         switch (currentScene)

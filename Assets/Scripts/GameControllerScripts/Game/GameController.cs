@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class GameController : MonoBehaviour
@@ -5,6 +6,9 @@ public class GameController : MonoBehaviour
     public static GameController instance;
     private GameState currentState;
     public GameState CurrentState => currentState;
+
+    public event Action<GameState> ChangeGameState;
+
 
     private void Awake()
     {
@@ -35,5 +39,6 @@ public class GameController : MonoBehaviour
         if (currentState == newState) return;
 
         currentState = newState;
+        ChangeGameState?.Invoke(currentState);
     }
 }

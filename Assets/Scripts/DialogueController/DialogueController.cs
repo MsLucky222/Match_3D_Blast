@@ -8,12 +8,7 @@ public class DialogueController : MonoBehaviour
     [SerializeField] TextMeshProUGUI dialogueText;
     [SerializeField] Dialogue dialogue;
     private Queue<string> sentences;
-    private Animator animator;
 
-    private void Awake()
-    {
-        animator = GetComponent<Animator>();
-    }
     private void Start()
     {
         sentences = new Queue<string>();
@@ -22,7 +17,6 @@ public class DialogueController : MonoBehaviour
 
     private void StartDialogue()
     {
-        animator.SetBool("IsOpen", true);
         sentences.Clear();
 
         foreach (var c in dialogue.Sentences)
@@ -58,6 +52,6 @@ public class DialogueController : MonoBehaviour
 
     private void EndDialogue()
     {
-        animator.SetBool("IsOpen", false);
+        Debug.Log("endDialog");
     }
 }

@@ -18,6 +18,9 @@ public class PairCollector : MonoBehaviour
     [SerializeField] float force;
     private int multiply;
 
+    [Header("Particle")]
+    [SerializeField] private GameObject particlePrefabMerge;
+
     private PairCollectorAudio pairCollectorAudio;
     private PairItemPlacer pairItemPlacer;
     public event Action FindedMatchItem;
@@ -59,6 +62,7 @@ public class PairCollector : MonoBehaviour
     {
         if (leftToy.Equals(rightToy))
         {
+            Instantiate(particlePrefabMerge, transform.position + Vector3.up * 4, particlePrefabMerge.transform.rotation);
             StartCoroutine(DestroyMatchItems());
         }
         else
@@ -69,6 +73,7 @@ public class PairCollector : MonoBehaviour
             Rigidbody rgb2 = itemOnTheRightDoor.GetComponent<Rigidbody>();
             rgb.isKinematic = false;
             rgb2.isKinematic = false;
+
 
             Vector3 direction = new Vector3(0, 0.1f, 1);
 
