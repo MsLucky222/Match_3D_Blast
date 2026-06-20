@@ -38,6 +38,12 @@ public class SceneController : MonoBehaviour
 
     public void Quit()
     {
+#if UNITY_EDITOR
+        Debug.Log("Exit");
+        EditorApplication.isPlaying = false;
+#else
+Debug.Log("Exit 2");
         Application.Quit();
+#endif
     }
 }

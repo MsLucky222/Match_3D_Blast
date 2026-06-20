@@ -44,25 +44,32 @@ public class PairItemPlacer : MonoBehaviour
                 return;
             }
 
-            StartCoroutine(Move(pairItem.Transform, pairItem.Rigidbody, item));
+            bool moveToLeft = pairCollector.ItemOnTheLeftDoor == null;
+            StartCoroutine(Move(pairItem.Transform, pairItem.Rigidbody, item, moveToLeft));
         }
     }
 
-    private IEnumerator Move(Transform targetItem, Rigidbody rgb, GameObject item)
+    private IEnumerator Move(Transform targetItem, Rigidbody rgb, GameObject item, bool moveToLeft)
     {
-        Vector3 targetPoint = pairCollector.ItemOnTheLeftDoor == null ? leftPoint.position : pairCollector.ItemOnTheRightDoor == null ? rightPoint.position : targetItem.position;
+        Vector3 targetPoint = moveToLeft ? leftPoint.position : rightPoint.position;
         item.layer = 6;
         pairCollector.AddItem(item);
         Quaternion targetRotation = Quaternion.Euler(-90, 0, -180);
+
         Vector3 pos;
+        bool StopMoveUp = false;
 
         while (targetItem != null && Vector3.Distance(targetItem.position, targetPoint) >= 0.5f)
         {
             pos = Vector3.MoveTowards(targetItem.position, targetPoint, Time.deltaTime * speed * multiply);
 
-            if (targetItem.position.y < targetPoint.y)
+            if (targetItem.position.y < targetPoint.y && !StopMoveUp)
             {
                 pos += Vector3.up * riseSpeed * Time.deltaTime;
+            }
+            else
+            {
+                StopMoveUp = true;
             }
 
             targetItem.position = pos;
