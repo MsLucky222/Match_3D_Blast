@@ -36,6 +36,6 @@ public class PairCollectorAudio : MonoBehaviour
     {
         audioSource.volume = aduioData.Value;
         audioSource.clip = aduioData.AudioClip;
-        audioSource.Play();
+        audioSource.PlayOneShot(audioSource.clip);
     }
 }

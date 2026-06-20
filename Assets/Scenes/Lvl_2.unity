@@ -1719,7 +1719,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4074869748965076497, guid: ace129eb277b3e4409539219f484b719, type: 3}
       propertyPath: timer
-      value: 150
+      value: 80
       objectReference: {fileID: 0}
     - target: {fileID: 4878047309809369473, guid: ace129eb277b3e4409539219f484b719, type: 3}
       propertyPath: m_Pivot.x
@@ -2565,24 +2565,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   taskToySpawn:
   - toy: {fileID: 6280104218131590354, guid: d8d5c532debcc7e4e97df77615e2a6dd, type: 3}
-    countToy: 4
+    countToy: 10
   - toy: {fileID: 9021620407592181445, guid: a50a7808bf421894eaaafddf33b97d66, type: 3}
-    countToy: 4
+    countToy: 10
   - toy: {fileID: 1466236278650441103, guid: 44fa139870ab23f428670c80f2994a5e, type: 3}
-    countToy: 4
+    countToy: 10
   - toy: {fileID: 4025442129393537423, guid: 0116b9afdb6abd945925f78c245ecd8c, type: 3}
-    countToy: 4
+    countToy: 10
   randomToySpawn:
-  - toy: {fileID: 4168391028177103964, guid: a7a7cd217eb18334f80e80bc99c8afbc, type: 3}
-    countToy: 4
   - toy: {fileID: 4999558315102478131, guid: 6f09c56cd63eea34b80a4f4bf0b87fd3, type: 3}
-    countToy: 4
-  - toy: {fileID: 4154848753529928213, guid: 88f68fc6161bebc49902f7e9b95508ca, type: 3}
-    countToy: 4
-  - toy: {fileID: 604098745541517436, guid: b799425856ff2bf45ace1390fe88cb7d, type: 3}
-    countToy: 4
-  - toy: {fileID: 8996615120565460078, guid: 2ed8fbc8ecaaa6a40a14f943bd6caf67, type: 3}
-    countToy: 4
+    countToy: 20
+  - toy: {fileID: 1015499285636360485, guid: 53941c39d5e1ec64f8b460405cc7fc2d, type: 3}
+    countToy: 20
+  - toy: {fileID: 8103463239907379200, guid: 4b49d5a5fb498cc44b2e616cf2d22ff3, type: 3}
+    countToy: 20
+  - toy: {fileID: 6374074733984451472, guid: 3c5aa6567ab09684e8a158fcdf4c010d, type: 3}
+    countToy: 20
 --- !u!1 &2194893057243198344
 GameObject:
   m_ObjectHideFlags: 0

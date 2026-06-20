@@ -2203,11 +2203,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   taskToySpawn:
   - toy: {fileID: 8579667233362299107, guid: 8f2837499c579484a88ccf8e5f06f6f6, type: 3}
-    countToy: 2
+    countToy: 10
   - toy: {fileID: 3944982795438203897, guid: 622e710cc79268a4a9b734d974c719ff, type: 3}
-    countToy: 2
+    countToy: 10
   - toy: {fileID: 961652933603013494, guid: cfe085c50cdb51a4d9a4de9ce455d872, type: 3}
-    countToy: 2
+    countToy: 10
   randomToySpawn: []
 --- !u!222 &2502653060407969660
 CanvasRenderer:
