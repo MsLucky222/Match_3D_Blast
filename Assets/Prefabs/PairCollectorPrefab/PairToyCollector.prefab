@@ -104,8 +104,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 0.9999998, z: 1.2006567}
-  m_Center: {x: 0, y: 0, z: 0.10032813}
+  m_Size: {x: 1, y: 0.9999998, z: 1.2187936}
+  m_Center: {x: 0, y: 0, z: 0.10939616}
 --- !u!1 &1004001868887280517
 GameObject:
   m_ObjectHideFlags: 0
@@ -267,8 +267,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 6, y: 8, z: 3.5985625}
-  m_Center: {x: 0, y: 7, z: 0.30176604}
+  m_Size: {x: 6, y: 8, z: 3.6502361}
+  m_Center: {x: 0, y: 7, z: 0.32760286}
 --- !u!82 &7640098357304337880
 AudioSource:
   m_ObjectHideFlags: 0
@@ -405,7 +405,7 @@ MonoBehaviour:
   - {fileID: 3246160445892150080}
   leftPoint: {fileID: 3313294675945419037}
   rightPoint: {fileID: 7219856859560829306}
-  speed: 5
+  speed: 8
   riseSpeed: 5
   particlePrefabClick: {fileID: 8176850701479282271, guid: b219c04f384e7f345bb8ae1fef443965, type: 3}
 --- !u!114 &8586073077571973514
@@ -596,8 +596,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 0.99999994, z: 1.200657}
-  m_Center: {x: 0, y: 0, z: 0.1003281}
+  m_Size: {x: 1, y: 0.9999998, z: 1.2187936}
+  m_Center: {x: 0, y: 0, z: 0.10939616}
 --- !u!1 &5267391644212526615
 GameObject:
   m_ObjectHideFlags: 0

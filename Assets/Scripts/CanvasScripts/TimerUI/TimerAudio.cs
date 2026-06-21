@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class TimerAudio : MonoBehaviour
@@ -56,7 +57,8 @@ public class TimerAudio : MonoBehaviour
 
     public void PlayFreezTimerSound()
     {
-        PlaySound(audioFreezTimer);
+        audioSource.volume = audioFreezTimer.Value;
+        audioSource.PlayOneShot(audioFreezTimer.AudioClip);
     }
 
     private void PlaySound(AduioData aduioData)

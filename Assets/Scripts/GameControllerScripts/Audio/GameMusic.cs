@@ -21,7 +21,7 @@ public class GameMusic : MonoBehaviour
 
     private void StateMusic(GameState currentState)
     {
-        if (currentState == GameState.Play || currentState == GameState.Tutorial)
+        if (currentState == GameState.Play || currentState == GameState.Tutorial || currentState == GameState.WinGame)
         {
             audioSource.UnPause();
         }
