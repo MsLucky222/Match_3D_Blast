@@ -226,6 +226,14 @@ PrefabInstance:
       propertyPath: m_Interactable
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6871622179780513366, guid: 1d45d797ed4de4743b134f68ddf00572, type: 3}
+      propertyPath: hintCooldown
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6871622179780513366, guid: 1d45d797ed4de4743b134f68ddf00572, type: 3}
+      propertyPath: countHintAbility
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 9135634037568490649, guid: 1d45d797ed4de4743b134f68ddf00572, type: 3}
       propertyPath: m_Name
       value: Down_Window
@@ -572,13 +580,7 @@ MonoBehaviour:
     countToy: 2
   - toy: {fileID: 964500609015576948, guid: 2e90945265070f34097e5ef027e002f5, type: 3}
     countToy: 2
-  - toy: {fileID: 5170127399391461942, guid: ce75cf25e63054e4bb20ba489b2b14c6, type: 3}
-    countToy: 2
-  - toy: {fileID: 4537068841082763348, guid: 9606ee9ef223137418f8d7a2fcce8ca2, type: 3}
-    countToy: 2
   - toy: {fileID: 2067288551921983061, guid: 44906fc9b32d0544d8f868715259f8e4, type: 3}
-    countToy: 2
-  - toy: {fileID: 1239659039813977467, guid: c6485432438462046b6611a34ba4e812, type: 3}
     countToy: 2
   - toy: {fileID: 6987263096493310204, guid: ea535e53edf609742a90bf2a4514783f, type: 3}
     countToy: 2

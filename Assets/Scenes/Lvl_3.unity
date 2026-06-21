@@ -2807,7 +2807,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4074869748965076497, guid: ace129eb277b3e4409539219f484b719, type: 3}
       propertyPath: timer
-      value: 60
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 4878047309809369473, guid: ace129eb277b3e4409539219f484b719, type: 3}
       propertyPath: m_Pivot.x
