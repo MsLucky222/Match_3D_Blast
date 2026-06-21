@@ -236,7 +236,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6871622179780513366, guid: 1d45d797ed4de4743b134f68ddf00572, type: 3}
       propertyPath: countHintAbility
-      value: 20
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 9135634037568490649, guid: 1d45d797ed4de4743b134f68ddf00572, type: 3}
       propertyPath: m_Name
@@ -542,8 +542,6 @@ MonoBehaviour:
   - toy: {fileID: 2342025602600708991, guid: 3943e1cfa51ed4d4b8f2822ebcc7d956, type: 3}
     countToy: 2
   randomToySpawn:
-  - toy: {fileID: 1166692655926673624, guid: e085c0493a8ae3e4bb0c30de571c83f0, type: 3}
-    countToy: 2
   - toy: {fileID: 5831475776275027809, guid: 42d5ecb7ee3b9f14daff81a506d7d772, type: 3}
     countToy: 2
   - toy: {fileID: 7192778777968753354, guid: 600fe93bc1e585b478902927d876bccb, type: 3}
@@ -560,15 +558,11 @@ MonoBehaviour:
     countToy: 2
   - toy: {fileID: 2214245848143352244, guid: 81f4eab0cefa88449a5645d212acec7e, type: 3}
     countToy: 2
-  - toy: {fileID: 7062293493297058399, guid: b860b26b97b10ab439903e0d84ff39d8, type: 3}
-    countToy: 2
   - toy: {fileID: 5948842861233248739, guid: a5533454e3e1dc6458756d3262c4b6bb, type: 3}
     countToy: 2
   - toy: {fileID: 8512456635982614719, guid: 1237636f22d012e479db07f1366665f8, type: 3}
     countToy: 2
   - toy: {fileID: 961652933603013494, guid: cfe085c50cdb51a4d9a4de9ce455d872, type: 3}
-    countToy: 2
-  - toy: {fileID: 5004792856964985863, guid: 80db62173b0ebe84bb0e2f3b488fd271, type: 3}
     countToy: 2
   - toy: {fileID: 3478256126787267535, guid: e27df77ef9421e54fbeab8a675ec393c, type: 3}
     countToy: 2
@@ -577,8 +571,6 @@ MonoBehaviour:
   - toy: {fileID: 3967542516271669616, guid: aad361bd40cefb5418e5a6eef8c7edaa, type: 3}
     countToy: 2
   - toy: {fileID: 5582183928517087252, guid: 09ffed7896230b444927477b356ce649, type: 3}
-    countToy: 2
-  - toy: {fileID: 4666873419509826601, guid: a92a58a6b8e1dc64fb433b55689809d7, type: 3}
     countToy: 2
   - toy: {fileID: 6280104218131590354, guid: d8d5c532debcc7e4e97df77615e2a6dd, type: 3}
     countToy: 2
@@ -594,15 +586,11 @@ MonoBehaviour:
     countToy: 2
   - toy: {fileID: 2449979372993181848, guid: ab3e1dee871b94d478d2fd6d92a7f484, type: 3}
     countToy: 2
-  - toy: {fileID: 564691614882723020, guid: 7564b7384820f7246806a57f98c1b38f, type: 3}
-    countToy: 2
   - toy: {fileID: 5628005592702719111, guid: 5de29826a9012a64aac2681a91234a5f, type: 3}
     countToy: 2
   - toy: {fileID: 2420854207842130095, guid: 03d09afb7febf6d4a9194490c2edc038, type: 3}
     countToy: 2
   - toy: {fileID: 8169412208029910705, guid: 1697017205c994c43a96e7f8296f1734, type: 3}
-    countToy: 2
-  - toy: {fileID: 7143308682593492932, guid: 4a0d09f09b7ad304799396bf01681aa3, type: 3}
     countToy: 2
   - toy: {fileID: 2455056824514218701, guid: c57814f298b9a7d43b93a111254a009a, type: 3}
     countToy: 2
@@ -618,8 +606,6 @@ MonoBehaviour:
     countToy: 2
   - toy: {fileID: 8014226894353012556, guid: 8f21c7f8bcc8cea449c9906479b00ae2, type: 3}
     countToy: 2
-  - toy: {fileID: 6443845558133327417, guid: 16ebc0415066f5947ad215d422470475, type: 3}
-    countToy: 2
   - toy: {fileID: 9067217006132562575, guid: 93be126823a52aa43b2e2af632f1868b, type: 3}
     countToy: 2
   - toy: {fileID: 1103826729920261518, guid: fdd8fc167f9ca194bb54c31fa7187f2d, type: 3}
@@ -630,13 +616,9 @@ MonoBehaviour:
     countToy: 2
   - toy: {fileID: 6374074733984451472, guid: 3c5aa6567ab09684e8a158fcdf4c010d, type: 3}
     countToy: 2
-  - toy: {fileID: 4999558315102478131, guid: 6f09c56cd63eea34b80a4f4bf0b87fd3, type: 3}
-    countToy: 2
   - toy: {fileID: 2297737858151284854, guid: 100d7612c3c8bb14ebe7b243b36dfc80, type: 3}
     countToy: 2
   - toy: {fileID: 49232388614003138, guid: 0c2da184c6c161142b461a59cbb11200, type: 3}
-    countToy: 2
-  - toy: {fileID: 4936403212982517891, guid: 274139f410e99c2499d3b7128b98a0c4, type: 3}
     countToy: 2
   - toy: {fileID: 8659310922690009244, guid: 6fb0f8d0321370a4395d7baa2598d433, type: 3}
     countToy: 2
@@ -644,15 +626,9 @@ MonoBehaviour:
     countToy: 2
   - toy: {fileID: 8608011533533148255, guid: e84f5ca3358a53440924e1744cf476a6, type: 3}
     countToy: 2
-  - toy: {fileID: 8831507619576668245, guid: 98454c5e5c63afa4f872c6433542a475, type: 3}
-    countToy: 2
   - toy: {fileID: 7660827524529157104, guid: 9db24117be2264a458fcef398241752f, type: 3}
     countToy: 2
-  - toy: {fileID: 364586675228948875, guid: 094ec3205f90fb749b9ad298f193e6bd, type: 3}
-    countToy: 2
   - toy: {fileID: 9138179104886153798, guid: 7431e9aa523c5324fb62d3655bc4d0f0, type: 3}
-    countToy: 2
-  - toy: {fileID: 9183721999476017862, guid: 0e9f872c27b7c6947b51216aae20b58a, type: 3}
     countToy: 2
   - toy: {fileID: 1515169804153241257, guid: 4f4b297765560dc49a6cb20f42de0849, type: 3}
     countToy: 2
@@ -670,10 +646,6 @@ MonoBehaviour:
     countToy: 2
   - toy: {fileID: 6273759933750069775, guid: 63a95e1bb7560fe4183b93fd65f2a181, type: 3}
     countToy: 2
-  - toy: {fileID: 2276919333296575214, guid: d8b0cd505bf8f294e99ea38c186c1b66, type: 3}
-    countToy: 2
-  - toy: {fileID: 5411150754524283861, guid: 1dea4adb437562748b6538ba0fcf59b8, type: 3}
-    countToy: 2
   - toy: {fileID: 2079552760042958648, guid: 073db61ac19403c4ab79efb9d9ce1b0e, type: 3}
     countToy: 2
   - toy: {fileID: 3279040653519144009, guid: 5ea4533420ee9034e83c0f68fdf4fdf5, type: 3}
@@ -684,13 +656,9 @@ MonoBehaviour:
     countToy: 2
   - toy: {fileID: 7535268360700353006, guid: e5d0b15457be6184781e9841dedef250, type: 3}
     countToy: 2
-  - toy: {fileID: 4661929041265055504, guid: b69cbfbfe4d584946b915a6e00b83c97, type: 3}
-    countToy: 2
   - toy: {fileID: 8525763554998814341, guid: ffe0b87f4c8fd6e4db8a86a424818582, type: 3}
     countToy: 2
   - toy: {fileID: 8687305808742996635, guid: 12cefa492b4c5c646af64782a81046c7, type: 3}
-    countToy: 2
-  - toy: {fileID: 988695020905465648, guid: 43cbd645b3b38c547ba7a1262e980c94, type: 3}
     countToy: 2
   - toy: {fileID: 6616560686198281468, guid: 3d446aff5a31a254284203c8919ac9df, type: 3}
     countToy: 2
@@ -700,19 +668,13 @@ MonoBehaviour:
     countToy: 2
   - toy: {fileID: 8432415878662586948, guid: d31d9ee01732c2549955e51636fbde4b, type: 3}
     countToy: 2
-  - toy: {fileID: 414662408038016350, guid: e7c1e11cdbff0c046b0c8435524b5fc7, type: 3}
-    countToy: 2
   - toy: {fileID: 5470152377992054111, guid: 5512d13f1536ee443ad08f8fa25ff129, type: 3}
     countToy: 2
   - toy: {fileID: 1992540082301827738, guid: 4f53eaa3a26bca5499cc6a586c05df54, type: 3}
     countToy: 2
   - toy: {fileID: 7868172005153436213, guid: 395a0f5d3721a9741b5e78c88800f7a7, type: 3}
     countToy: 2
-  - toy: {fileID: 9043112303185314960, guid: b90ab86c1f610174a8aeb7ba21e9b04a, type: 3}
-    countToy: 2
   - toy: {fileID: 8028132577727087080, guid: 10f9487beda2a9c47a831995c978d405, type: 3}
-    countToy: 2
-  - toy: {fileID: 2954061888437482457, guid: 6da54e22fb044e4429c487fdc9ac6815, type: 3}
     countToy: 2
   - toy: {fileID: 8871422804154220422, guid: d34149eb2c8cd814f8bd096d3fa44f4e, type: 3}
     countToy: 2
@@ -730,8 +692,6 @@ MonoBehaviour:
     countToy: 2
   - toy: {fileID: 6267771559929767146, guid: dadd276e37663124c9226d0f78ddd4bc, type: 3}
     countToy: 2
-  - toy: {fileID: 1568396707451854507, guid: 48be0027ddc76f048bff9d28b60828ba, type: 3}
-    countToy: 2
   - toy: {fileID: 5926691436643733603, guid: 2b41fba2a9b15454c83804ed538cad89, type: 3}
     countToy: 2
   - toy: {fileID: 398739865846919071, guid: cec189a2fc45ce349a7046a3de56badd, type: 3}
@@ -743,8 +703,6 @@ MonoBehaviour:
   - toy: {fileID: 4902750255128503558, guid: ec534016d97c6ec4f972ee60ccb06460, type: 3}
     countToy: 2
   - toy: {fileID: 5402943110395815559, guid: 11e096342fd903f4da6f67aa532f53f9, type: 3}
-    countToy: 2
-  - toy: {fileID: 7426580529652602367, guid: 7989e016561f6814da792c2edf3f2ec7, type: 3}
     countToy: 2
 --- !u!114 &304389149
 MonoBehaviour:

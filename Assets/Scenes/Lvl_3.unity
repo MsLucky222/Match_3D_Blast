@@ -1544,19 +1544,19 @@ MonoBehaviour:
     countToy: 4
   randomToySpawn:
   - toy: {fileID: 8579667233362299107, guid: 797e57934a61ee24ca32ac541a722b24, type: 3}
-    countToy: 4
+    countToy: 6
   - toy: {fileID: 8512456635982614719, guid: d157ed135d10a4241a08f9136cc32d2f, type: 3}
-    countToy: 4
+    countToy: 6
   - toy: {fileID: 8831507619576668245, guid: cc3d478bce48a524eba5281cb8210edd, type: 3}
-    countToy: 4
+    countToy: 6
   - toy: {fileID: 3381330183096963396, guid: a4ff72153800fdf41b2ed486c8d0d994, type: 3}
-    countToy: 4
+    countToy: 6
   - toy: {fileID: 4154848753529928213, guid: a48c3d59e68efbc4992d0a4e899bdc77, type: 3}
-    countToy: 4
+    countToy: 6
   - toy: {fileID: 4666873419509826601, guid: 222f315c3bf08a146a25d60e46f07a5e, type: 3}
-    countToy: 4
+    countToy: 6
   - toy: {fileID: 5539302416383133493, guid: 4df68661182f48b42acace9de1e7edd9, type: 3}
-    countToy: 4
+    countToy: 6
 --- !u!114 &937768967
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2807,7 +2807,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4074869748965076497, guid: ace129eb277b3e4409539219f484b719, type: 3}
       propertyPath: timer
-      value: 50
+      value: 55
       objectReference: {fileID: 0}
     - target: {fileID: 4878047309809369473, guid: ace129eb277b3e4409539219f484b719, type: 3}
       propertyPath: m_Pivot.x
