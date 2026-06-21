@@ -224,10 +224,10 @@ RectTransform:
   - {fileID: 1360508250}
   - {fileID: 1386052163}
   - {fileID: 2538159622866323658}
-  - {fileID: 1418519793897252620}
+  - {fileID: 1526957917}
   - {fileID: 142834506}
   - {fileID: 1011890781}
-  - {fileID: 1526957917}
+  - {fileID: 1418519793897252620}
   m_Father: {fileID: 1315338961}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -274,7 +274,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.0000019073486}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 673.618, y: 285.704}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &142834508
@@ -1290,7 +1290,7 @@ PlayableDirector:
   m_GameObject: {fileID: 1526957913}
   m_Enabled: 1
   serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: a9495b03c8c164c408e2ecb765b02bbc, type: 2}
+  m_PlayableAsset: {fileID: 11400000, guid: fb32c9561bc31d64caf8215e28b6c50e, type: 2}
   m_InitialState: 0
   m_WrapMode: 2
   m_DirectorUpdateMode: 1
@@ -1426,16 +1426,6 @@ PlayableDirector:
     value: {fileID: 142834505}
   - key: {fileID: 7262746831789375598, guid: a9495b03c8c164c408e2ecb765b02bbc, type: 2}
     value: {fileID: 142834505}
-  - key: {fileID: 8855462876362508679, guid: ae0342e012b5cff4485c2fbce243594c, type: 2}
-    value: {fileID: 844107786}
-  - key: {fileID: 4927250150993688911, guid: 056e56fafae21a24caf6d9b4be4e4894, type: 2}
-    value: {fileID: 844107786}
-  - key: {fileID: -4184427860498092278, guid: 38095f8a959effe49bcd181a9835f118, type: 2}
-    value: {fileID: 844107786}
-  - key: {fileID: 3599940897460895453, guid: 7020aaa473e4f354d829a0ad6a86bc6d, type: 2}
-    value: {fileID: 844107786}
-  - key: {fileID: -8664760828258044405, guid: a9495b03c8c164c408e2ecb765b02bbc, type: 2}
-    value: {fileID: 844107786}
   - key: {fileID: 6532793532230910617, guid: ba6ee075f452894488cbb006bf85199a, type: 2}
     value: {fileID: 844107786}
   - key: {fileID: 1581938892528455442, guid: ba6ee075f452894488cbb006bf85199a, type: 2}
@@ -2094,29 +2084,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1423239510968162273, guid: db3e49666f99aa941b752daf86e64d5c, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 289
-      objectReference: {fileID: 0}
-    - target: {fileID: 1423239510968162273, guid: db3e49666f99aa941b752daf86e64d5c, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -27
-      objectReference: {fileID: 0}
-    - target: {fileID: 6344491830570550162, guid: db3e49666f99aa941b752daf86e64d5c, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: -253
-      objectReference: {fileID: 0}
     - target: {fileID: 7485019306402185980, guid: db3e49666f99aa941b752daf86e64d5c, type: 3}
       propertyPath: m_Name
       value: AllMenu
-      objectReference: {fileID: 0}
-    - target: {fileID: 7641369154014863484, guid: db3e49666f99aa941b752daf86e64d5c, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8698147989353160769, guid: db3e49666f99aa941b752daf86e64d5c, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

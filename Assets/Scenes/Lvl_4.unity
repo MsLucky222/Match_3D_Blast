@@ -1278,18 +1278,6 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
-        - m_Target: {fileID: 1212920998}
-          m_TargetAssemblyTypeName: UnityEngine.UI.Selectable, UnityEngine.UI
-          m_MethodName: set_interactable
-          m_Mode: 6
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
 --- !u!114 &503737208
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2539,7 +2527,7 @@ PlayableDirector:
   m_GameObject: {fileID: 1209015256}
   m_Enabled: 1
   serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: 0a1dd20f01eb0374e86519b6d6887254, type: 2}
+  m_PlayableAsset: {fileID: 11400000, guid: a20898e7f59df6941ad7c0bbe502a7e2, type: 2}
   m_InitialState: 1
   m_WrapMode: 2
   m_DirectorUpdateMode: 1
@@ -4224,10 +4212,10 @@ RectTransform:
   - {fileID: 1679238228}
   - {fileID: 197668492}
   - {fileID: 1223169319}
-  - {fileID: 2178747053329664576}
-  - {fileID: 1492009386}
   - {fileID: 503737211}
+  - {fileID: 1492009386}
   - {fileID: 1209015257}
+  - {fileID: 2178747053329664576}
   m_Father: {fileID: 1315338961}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}

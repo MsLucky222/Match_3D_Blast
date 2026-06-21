@@ -143,6 +143,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3388804966790648405, guid: 1d45d797ed4de4743b134f68ddf00572, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3388804966790648405, guid: 1d45d797ed4de4743b134f68ddf00572, type: 3}
       propertyPath: freezCooldown
       value: 10
       objectReference: {fileID: 0}

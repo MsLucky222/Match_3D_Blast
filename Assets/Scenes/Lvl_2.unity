@@ -939,7 +939,7 @@ PlayableDirector:
   m_GameObject: {fileID: 1115385509}
   m_Enabled: 1
   serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: fcc13c8d90195f44d9a33e1d25611d32, type: 2}
+  m_PlayableAsset: {fileID: 11400000, guid: 1080197ac1a2c7c48a4feb30b3626417, type: 2}
   m_InitialState: 1
   m_WrapMode: 2
   m_DirectorUpdateMode: 1
@@ -1015,18 +1015,6 @@ PlayableDirector:
     value: {fileID: 870780578}
   - key: {fileID: 4125047125625004150, guid: fcc13c8d90195f44d9a33e1d25611d32, type: 2}
     value: {fileID: 1115385514}
-  - key: {fileID: 9078226190096495807, guid: 40ba0ea94aa444242b59d0d3a22e48d1, type: 2}
-    value: {fileID: 2065152467}
-  - key: {fileID: 4538594284028744063, guid: 0646d09240007c64fae5b198178eb2e7, type: 2}
-    value: {fileID: 2065152467}
-  - key: {fileID: 7852160731089583150, guid: 1080197ac1a2c7c48a4feb30b3626417, type: 2}
-    value: {fileID: 2065152467}
-  - key: {fileID: -3628665957675043941, guid: baee66208ec4d9346b16a57a55552968, type: 2}
-    value: {fileID: 2065152467}
-  - key: {fileID: 4749125771687743183, guid: 946b48b42e1b79944be59ae88160fa2f, type: 2}
-    value: {fileID: 2065152467}
-  - key: {fileID: -3736864786463306014, guid: fcc13c8d90195f44d9a33e1d25611d32, type: 2}
-    value: {fileID: 2065152467}
   - key: {fileID: 613485956113573712, guid: 8ff2837628ffbbc4799e96cc047adb8b, type: 2}
     value: {fileID: 1239608103}
   - key: {fileID: -309003575395153189, guid: 8ff2837628ffbbc4799e96cc047adb8b, type: 2}
@@ -1039,8 +1027,6 @@ PlayableDirector:
     value: {fileID: 1921314355}
   - key: {fileID: 4942813555626254561, guid: 8ff2837628ffbbc4799e96cc047adb8b, type: 2}
     value: {fileID: 870780578}
-  - key: {fileID: 6800577195297401829, guid: 8ff2837628ffbbc4799e96cc047adb8b, type: 2}
-    value: {fileID: 2065152467}
   - key: {fileID: 1821727219499871395, guid: 40ba0ea94aa444242b59d0d3a22e48d1, type: 2}
     value: {fileID: 276270804}
   - key: {fileID: 5209597447753174140, guid: 0646d09240007c64fae5b198178eb2e7, type: 2}
@@ -1787,7 +1773,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4878047309809369473, guid: ace129eb277b3e4409539219f484b719, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -4.300049
+      value: -4.300293
       objectReference: {fileID: 0}
     - target: {fileID: 4878047309809369473, guid: ace129eb277b3e4409539219f484b719, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2504,10 +2490,10 @@ RectTransform:
   - {fileID: 2433663345583718723}
   - {fileID: 7446532535340421320}
   - {fileID: 1895735463}
-  - {fileID: 618718614}
-  - {fileID: 1239608102}
-  - {fileID: 1803061942}
   - {fileID: 1115385510}
+  - {fileID: 1803061942}
+  - {fileID: 1239608102}
+  - {fileID: 618718614}
   m_Father: {fileID: 1315338961}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -3204,6 +3190,10 @@ PrefabInstance:
     - target: {fileID: 1026680814202179472, guid: db3e49666f99aa941b752daf86e64d5c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1072297048224725174, guid: db3e49666f99aa941b752daf86e64d5c, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 81.365234
       objectReference: {fileID: 0}
     - target: {fileID: 1397663263319986880, guid: db3e49666f99aa941b752daf86e64d5c, type: 3}
       propertyPath: m_AnchorMax.x

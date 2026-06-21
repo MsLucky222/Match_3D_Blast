@@ -18,7 +18,24 @@ public class TimelineController : MonoBehaviour
     {
         films = new Queue<PlayableAsset>();
         GameController.instance.TutorialGame();
+        GameController.instance.ChangeGameState += StopTimeline;
         StartFilm();
+    }
+
+
+    private void StopTimeline(GameState state)
+    {
+        if (state == GameState.Tutorial)
+        {
+            if (playable.time != 0)
+            {
+                playable.Play();
+            }
+        }
+        else
+        {
+            playable.Pause();
+        }
     }
 
     private void StartFilm()

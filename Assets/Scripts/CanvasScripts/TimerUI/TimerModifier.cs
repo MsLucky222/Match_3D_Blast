@@ -27,6 +27,7 @@ public class TimerModifier : MonoBehaviour
 
         freezAbility.FreezTimer += TimerFreez;
         GameController.instance.ChangeGameState += IsStopTimer;
+        IsStopTimer(GameController.instance.CurrentState);
         timer.TimeOut += ColorChange;
     }
 
