@@ -19,6 +19,11 @@ public class PairItemPlacer : MonoBehaviour
     [Header("Particle")]
     [SerializeField] private GameObject particlePrefabClick;
 
+    // parameters for the Toy items
+    private Quaternion targetRotation;
+    private float distance = 0.5f;
+    private int targetLayer = 6;
+
     public event Action placedItems;
     private PairCollector pairCollector;
     private PairCollectorAudio pairCollectorAudio;
@@ -27,6 +32,11 @@ public class PairItemPlacer : MonoBehaviour
     {
         pairCollectorAudio = GetComponent<PairCollectorAudio>();
         pairCollector = GetComponent<PairCollector>();
+    }
+
+    private void Start()
+    {
+        targetRotation = Quaternion.Euler(-90, 0, -180);
     }
 
     public void RequestPlacer(ICollectable pairItem, GameObject item)
@@ -52,14 +62,13 @@ public class PairItemPlacer : MonoBehaviour
     private IEnumerator Move(Transform targetItem, Rigidbody rgb, GameObject item, bool moveToLeft)
     {
         Vector3 targetPoint = moveToLeft ? leftPoint.position : rightPoint.position;
-        item.layer = 6;
+        item.layer = targetLayer;
         pairCollector.AddItem(item);
-        Quaternion targetRotation = Quaternion.Euler(-90, 0, -180);
 
         Vector3 pos;
         bool StopMoveUp = false;
 
-        while (targetItem != null && Vector3.Distance(targetItem.position, targetPoint) >= 0.5f)
+        while (targetItem != null && Vector3.Distance(targetItem.position, targetPoint) >= distance)
         {
             pos = Vector3.MoveTowards(targetItem.position, targetPoint, Time.deltaTime * speed * multiply);
 
@@ -94,7 +103,7 @@ public class PairItemPlacer : MonoBehaviour
         int num = Random.Range(0, basePoint.Length - 1);
         Vector3 targetPoint = basePoint[num].position;
 
-        while (Vector3.Distance(targetItem.position, targetPoint) > 0.5f)
+        while (Vector3.Distance(targetItem.position, targetPoint) > distance)
         {
             targetItem.position = Vector3.MoveTowards(targetItem.position, targetPoint, Time.deltaTime * speed * multiply);
             targetItem.rotation = Quaternion.RotateTowards(targetItem.rotation, Quaternion.identity, Time.deltaTime * speed * multiply);

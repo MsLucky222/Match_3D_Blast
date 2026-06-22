@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class PairCollector : MonoBehaviour
@@ -8,8 +9,8 @@ public class PairCollector : MonoBehaviour
     [Header("Match Items")]
     [SerializeField] private GameObject itemOnTheLeftDoor;
     [SerializeField] private GameObject itemOnTheRightDoor;
-    private ToyData leftToy;
-    private ToyData rightToy;
+    private PairItem leftToy;
+    private PairItem rightToy;
 
     public GameObject ItemOnTheLeftDoor { get { return itemOnTheLeftDoor; } set { itemOnTheLeftDoor = value; } }
     public GameObject ItemOnTheRightDoor { get { return itemOnTheRightDoor; } private set { } }
@@ -49,18 +50,18 @@ public class PairCollector : MonoBehaviour
         if (itemOnTheLeftDoor == null)
         {
             itemOnTheLeftDoor = item;
-            leftToy = item.GetComponent<PairItem>().ToyData;
+            leftToy = item.GetComponent<PairItem>();
         }
         else if (itemOnTheRightDoor == null)
         {
             itemOnTheRightDoor = item;
-            rightToy = item.GetComponent<PairItem>().ToyData;
+            rightToy = item.GetComponent<PairItem>();
         }
     }
 
     private void IsMatchItems()
     {
-        if (leftToy.Equals(rightToy))
+        if (leftToy.ToyData.Equals(rightToy.ToyData))
         {
             Instantiate(particlePrefabMerge, transform.position + Vector3.up * 4, particlePrefabMerge.transform.rotation);
             StartCoroutine(DestroyMatchItems());
@@ -69,8 +70,8 @@ public class PairCollector : MonoBehaviour
         {
             pairCollectorAudio.ChoosErrorMergeSound();
 
-            Rigidbody rgb = itemOnTheLeftDoor.GetComponent<Rigidbody>();
-            Rigidbody rgb2 = itemOnTheRightDoor.GetComponent<Rigidbody>();
+            Rigidbody rgb = leftToy.Rigidbody;
+            Rigidbody rgb2 = rightToy.Rigidbody;
             rgb.isKinematic = false;
             rgb2.isKinematic = false;
 
@@ -88,7 +89,7 @@ public class PairCollector : MonoBehaviour
         yield return new WaitForSeconds(0.1f);
         pairCollectorAudio.ChoosMergeSound();
 
-        RemoveItem?.Invoke(rightToy);
+        RemoveItem?.Invoke(rightToy.ToyData);
         Destroy(itemOnTheLeftDoor);
         Destroy(itemOnTheRightDoor);
         FindedMatchItem?.Invoke();
